@@ -1,0 +1,10 @@
+{
+  "name": "aquaflow-water-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AquaFlow municipal water schedule dashboard with a local AI assistant",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": { "node": ">=18.0.0" }
+}
